@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://physreal.github.io/anonymous_web/sitemap.xml
+Sitemap: https://physreal.github.io/project_web/sitemap.xml
